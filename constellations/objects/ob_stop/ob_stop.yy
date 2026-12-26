@@ -1,7 +1,9 @@
 {
   "$GMObject":"",
   "%Name":"ob_stop",
-  "eventList":[],
+  "eventList":[
+    {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
+  ],
   "managed":true,
   "name":"ob_stop",
   "overriddenProperties":[],
@@ -32,5 +34,5 @@
     "path":"sprites/sp_sp_1/sp_sp_1.yy",
   },
   "spriteMaskId":null,
-  "visible":true,
+  "visible":false,
 }
