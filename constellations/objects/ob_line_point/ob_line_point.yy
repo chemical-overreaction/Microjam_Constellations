@@ -1,6 +1,6 @@
 {
   "$GMObject":"",
-  "%Name":"ob_line_2",
+  "%Name":"ob_line_point",
   "eventList":[
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":0,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":3,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
@@ -8,7 +8,7 @@
     {"$GMEvent":"v1","%Name":"","collisionObjectId":null,"eventNum":0,"eventType":8,"isDnD":false,"name":"","resourceType":"GMEvent","resourceVersion":"2.0",},
   ],
   "managed":true,
-  "name":"ob_line_2",
+  "name":"ob_line_point",
   "overriddenProperties":[],
   "parent":{
     "name":"constellations",
@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sp_temp_star",
-    "path":"sprites/sp_temp_star/sp_temp_star.yy",
+    "name":"sp_sp",
+    "path":"sprites/sp_sp/sp_sp.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -22,7 +22,7 @@
     {"id":{"name":"ob_button","path":"objects/ob_button/ob_button.yy",},},
     {"id":{"name":"ob_camera","path":"objects/ob_camera/ob_camera.yy",},},
     {"id":{"name":"ob_line_1","path":"objects/ob_line_1/ob_line_1.yy",},},
-    {"id":{"name":"ob_line_2","path":"objects/ob_line_2/ob_line_2.yy",},},
+    {"id":{"name":"ob_line_point","path":"objects/ob_line_point/ob_line_point.yy",},},
     {"id":{"name":"ob_screen","path":"objects/ob_screen/ob_screen.yy",},},
     {"id":{"name":"ob_star","path":"objects/ob_star/ob_star.yy",},},
     {"id":{"name":"ob_stop","path":"objects/ob_stop/ob_stop.yy",},},

@@ -1,2 +1,0 @@
-//select/unselect
-clicked = !clicked
